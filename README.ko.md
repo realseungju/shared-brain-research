@@ -4,7 +4,7 @@
 
 **상태: 0.1 — 초기 공개판.** 기록 스키마는 바뀔 수 있습니다. [CHANGELOG.md](CHANGELOG.md)를 보세요.
 
-English: [README.md](README.md)
+[빠른 시작](https://realseungju.github.io/shared-brain-research/quick-start/) · English: [README.md](README.md)
 
 Shared Brain Research는 저장소를 Claude Code·Hermes·Codex CLI 같은 AI의 지속 가능한
 작업 기억으로 만듭니다. 연구 질문, 실험 조건, 근거, 주장, 미팅 피드백, task, session 인계를

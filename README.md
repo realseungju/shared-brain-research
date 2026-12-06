@@ -4,7 +4,7 @@ Git-native experiment memory and cross-agent handoff for computational researche
 
 **Status: 0.1 — early release.** The record schema may still change; see [CHANGELOG.md](CHANGELOG.md).
 
-한국어 문서: [README.ko.md](README.ko.md)
+[Quick Start (Korean)](https://realseungju.github.io/shared-brain-research/quick-start/) · 한국어 문서: [README.ko.md](README.ko.md)
 
 Shared Brain Research turns a repository into the durable working memory for Claude Code,
 Hermes, Codex CLI, and other coding agents. It keeps research questions, experiment
